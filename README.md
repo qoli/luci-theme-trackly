@@ -4,9 +4,13 @@
 
 [下載最新版 IPK](https://github.com/qoli/luci-theme-trackly/releases/latest) · [驗收紀錄](docs/acceptance.md)
 
-![iStoreOS 24.10.8 實測：桌面亮色主題](docs/images/desktop-light.png)
+## 預覽
 
-[查看手機暗色畫面](docs/images/mobile-dark.png)
+手機亮色介面的實機畫面。
+
+| 登入 | 系統狀態 | localClash 概覽 |
+| :---: | :---: | :---: |
+| <img src="docs/images/mobile-login.jpg" alt="Trackly 手機登入畫面" width="240"> | <img src="docs/images/mobile-status.jpg" alt="Trackly 手機系統狀態畫面" width="240"> | <img src="docs/images/mobile-localclash.jpg" alt="Trackly 手機 localClash 概覽畫面" width="240"> |
 
 ## 功能
 
